@@ -1,4 +1,4 @@
-# クリップボード履歴（ClipboardHistory）
+# cbh — クリップボード履歴（ClipboardHistory）
 
 Tinycast のクリップボード履歴を置き換えるための、自作の macOS メニューバーアプリです。
 強い権限を外のアプリに渡さずに済むよう、中身をすべて自分で読める形で作っています。
@@ -47,8 +47,8 @@ Tinycast のクリップボード履歴の機能を一通り入れています�
 必要なもの: macOS 14 以降、Xcode（またはコマンドラインツール）の Swift 5.10 以降。
 
 ```bash
-git clone https://github.com/naotama2002/clipboard-history.git
-cd clipboard-history
+git clone https://github.com/naotama2002/cbh.git
+cd cbh
 swift test                      # 中核部分のテスト
 INSTALL=1 ./scripts/build-app.sh   # ビルドして ~/Applications に入れて起動
 ```

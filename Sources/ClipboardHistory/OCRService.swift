@@ -8,7 +8,7 @@ import ClipCore
 /// キーボードやマウスを触っていないときに、1件ずつ処理する。
 final class OCRService {
     private let store: HistoryStore
-    private let queue = DispatchQueue(label: "dev.naotama.clipboard-history.ocr", qos: .utility)
+    private let queue = DispatchQueue(label: "dev.naotama.cbh.ocr", qos: .utility)
     private var timer: Timer?
     private var busy = false
 
