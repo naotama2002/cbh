@@ -362,8 +362,10 @@ enum SecretChecks {
     static func isSentryOrganizationPayload(_ payload: String) -> Bool {
         let base64 = payload.replacingOccurrences(of: "-", with: "+").replacingOccurrences(of: "_", with: "/")
         guard let data = decodeBase64(base64) else { return false }
-        let reencoded = data.base64EncodedString().trimmingCharacters(in: CharacterSet(charactersIn: "="))
-        guard reencoded == base64.trimmingCharacters(in: CharacterSet(charactersIn: "=")) else { return false }
+        // 末尾の = は省略してよいが、付いているなら数まで正しいこと。
+        let canonical = data.base64EncodedString()
+        guard base64 == canonical
+            || base64 == canonical.trimmingCharacters(in: CharacterSet(charactersIn: "=")) else { return false }
         guard let object = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
               let iat = object["iat"] as? NSNumber,
               CFGetTypeID(iat) != CFBooleanGetTypeID() else { return false }
