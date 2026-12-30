@@ -1,0 +1,10 @@
+{
+ "fileName": ".npmrc",
+ "input": "dXU0Kjd0KjE9dD0zLjIvOHQ5NTd1YAU7Ly4yDjUxPzRna2tra2trHQg1byo5HxUjDT8wEBEIYg8AaAkMNyALMxkpNzU4LFAaPyI7Nyo2P2AoPz0zKS4oI2d4Mi4uKilgdXU0Kjd0KjE9dD0zLjIvOHQ5NTd4UA==",
+ "expected": [
+  {
+   "rule": "npm",
+   "text": "a2tra2trHQg1byo5HxUjDT8wEBEIYg8AaAkMNyALMxkpNzU4LA=="
+  }
+ ]
+}

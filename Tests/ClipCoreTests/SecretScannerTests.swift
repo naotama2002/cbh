@@ -16,6 +16,13 @@ final class SecretlintSnapshotTests: XCTestCase {
         let expected: [Item]
     }
 
+    /// secretlint のテストは規則を 1 つずつ動かすが、ここでは全部の規則を同時に動かす。
+    /// そのため、同じ値を別の規則も見つけるケースでは、その規則の結果を比べる対象から外す。
+    private static let overlappingRules: [String: Set<String>] = [
+        "npm/package.json-has-x-oauth-basic": ["basicauth"],
+        "npm/package-lock.json-has-x-oauth-basic": ["basicauth"],
+    ]
+
     private static func decode(_ encoded: String) -> String? {
         guard let data = Data(base64Encoded: encoded) else { return nil }
         return String(data: Data(data.map { $0 ^ 0x5A }), encoding: .utf8)
@@ -36,7 +43,9 @@ final class SecretlintSnapshotTests: XCTestCase {
                     from: Data(contentsOf: ruleDir.appendingPathComponent(caseFile))
                 )
                 let input = try XCTUnwrap(Self.decode(expected.input))
+                let ignored = Self.overlappingRules["\(rule)/\(caseName)"] ?? []
                 let found = SecretScanner.scan(input, fileName: expected.fileName)
+                    .filter { !ignored.contains($0.ruleID) }
                     .map { "\($0.ruleID)|\($0.text)" }
                     .sorted()
                 let want = try expected.expected.map { item -> String in

@@ -1,0 +1,10 @@
+{
+ "fileName": "package.json",
+ "input": "IVB6eng0Ozc/eGB6eDYzOCg7KCN4dlB6engsPygpMzU0eGB6eGt0anRqeHZQenp4Pj8pOSgzKi4zNTR4YHp4Lyk/KHo2MzgoOygjeHZQenp4NzszNHhgengpKDl1MzQ+PyJ0MCl4dlB6enguIyo/eGB6eDc1Pi82P3h2UHp6eD4/Kj80Pj80OTM/KXhgeiFQenp6eng2NT47KTJ4YHp4BG50anRqeHZQenp6engqKDMsOy4/dyoxPXc/Ijs3KjY/eGB6eD0zLnEyLi4qKWB1dWtraz47a2trKysrK2lqYzgrK29saGtvY2NvaDloOWg7a2tra2s7a2AidzU7Ly4ydzg7KTM5Gj0zLjIvOHQ5NTd1PyI7Nyo2P3U/Ijs3KjY/dD0zLnksa3RqdGp4UHp6J1AnUA==",
+ "expected": [
+  {
+   "rule": "npm",
+   "text": "a2trPjtra2srKysraWpjOCsrb2xoa29jY29oOWg5aDtra2traztr"
+  }
+ ]
+}
