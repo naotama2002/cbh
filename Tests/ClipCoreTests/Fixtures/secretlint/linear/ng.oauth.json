@@ -1,0 +1,10 @@
+{
+ "fileName": "input.txt",
+ "input": "FhMUHxsIBRsZGR8JCQUOFREfFGc2MzQFNTsvLjIFOWNiO25rP2I/Yz8+PGttOGpuPG9tbmg5bmptOGo+bTtvbWJoOztubmk5aGJqYmI/bDxvb21vPmo5Yzw4YmpsbFA=",
+ "expected": [
+  {
+   "rule": "linear",
+   "text": "NjM0BTU7Ly4yBTljYjtuaz9iP2M/PjxrbThqbjxvbW5oOW5qbThqPm07b21iaDs7bm5pOWhiamJiP2w8b29tbz5qOWM8OGJqbGw="
+  }
+ ]
+}

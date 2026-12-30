@@ -1,0 +1,22 @@
+{
+ "fileName": "input.txt",
+ "input": "eChiBRs7agV3GztqBXcbO2oFdxs7agV3GztqBXcbO2oFdxs7agV3AGN4UHIoYgVoOzluaG9tbG08Y2lrPDhsYmk7aD9vbWloY24+bjhrbms8P24Fc1ABKGIFaDs5bmhvbWxtPGNpazw4bGJpO2g/b21paGNuPm44a25rPD9udwdQmPooYgVoOzluaG9tbG08Y2lrPDhsYmk7aD9vbWloY24+bjhrbms8P247udraUA==",
+ "expected": [
+  {
+   "rule": "replicate",
+   "text": "KGIFGztqBXcbO2oFdxs7agV3GztqBXcbO2oFdxs7agV3GztqBXcAYw=="
+  },
+  {
+   "rule": "replicate",
+   "text": "KGIFaDs5bmhvbWxtPGNpazw4bGJpO2g/b21paGNuPm44a25rPD9uBQ=="
+  },
+  {
+   "rule": "replicate",
+   "text": "KGIFaDs5bmhvbWxtPGNpazw4bGJpO2g/b21paGNuPm44a25rPD9udw=="
+  },
+  {
+   "rule": "replicate",
+   "text": "KGIFaDs5bmhvbWxtPGNpazw4bGJpO2g/b21paGNuPm44a25rPD9uOw=="
+  }
+ ]
+}

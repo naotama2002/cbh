@@ -1,0 +1,10 @@
+{
+ "fileName": "input.txt",
+ "input": "PjU5MT8oeiktOyg3ei80NjU5MXp5egkNFxEfA3drdzQrID8ILx4iPgkUHWkLFDMSFWkRdTdqA2wyHSwcbW88KjMgAj0UExVsPS1Q",
+ "expected": [
+  {
+   "rule": "docker",
+   "text": "CQ0XER8Dd2t3NCsgPwgvHiI+CRQdaQsUMxIVaRF1N2oDbDIdLBxtbzwqMyACPRQTFWw9LQ=="
+  }
+ ]
+}

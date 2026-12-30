@@ -1,0 +1,22 @@
+{
+ "fileName": "input.txt",
+ "input": "Pip0KS50Pj90aDs5bmhvbWxtPGNpazw4bGJpO2g/b21paGNuPm44a25rPD9uO2M8Y2Jub1A+KnQpLnQ+Pyx0aDs5bmhvbWxtPGNpazw4bGJpO2g/b21paGNuPm44a25rPD9uO2M8Y2Jub1A+KnQpLnQqKHdraGkFLj8pLnRoOzluaG9tbG08Y2lrPDhsYmk7aD9vbWloY24+bjhrbms8P247YzxjYm5vUD4qdCkudD4zLzU5MiA2Kig/PDMxNzAxLiAzKDgtLi80IjcwMjEtLDAgdGg7OW5ob21sbTxjaWs8OGxiaTtoP29taWhjbj5uOGtuazw/bjtjPGNibm9Q",
+ "expected": [
+  {
+   "rule": "doppler",
+   "text": "Pip0KS50Pj90aDs5bmhvbWxtPGNpazw4bGJpO2g/b21paGNuPm44a25rPD9uO2M8Y2Jubw=="
+  },
+  {
+   "rule": "doppler",
+   "text": "Pip0KS50Pj8sdGg7OW5ob21sbTxjaWs8OGxiaTtoP29taWhjbj5uOGtuazw/bjtjPGNibm8="
+  },
+  {
+   "rule": "doppler",
+   "text": "Pip0KS50Kih3a2hpBS4/KS50aDs5bmhvbWxtPGNpazw4bGJpO2g/b21paGNuPm44a25rPD9uO2M8Y2Jubw=="
+  },
+  {
+   "rule": "doppler",
+   "text": "Pip0KS50PjMvNTkyIDYqKD88MzE3MDEuIDMoOC0uLzQiNzAyMS0sMCB0aDs5bmhvbWxtPGNpazw4bGJpO2g/b21paGNuPm44a25rPD9uO2M8Y2Jubw=="
+  }
+ ]
+}

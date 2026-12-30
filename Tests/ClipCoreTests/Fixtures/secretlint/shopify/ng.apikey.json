@@ -1,0 +1,22 @@
+{
+ "fileName": "input.txt",
+ "input": "dXV6CTUvKDk/YHoyLi4qKWB1dSkyNSozPCN0Pj8sdTkyOzQ9PzY1PXU7Kip3KT85KD8udzE/I3c2PzQ9LjJ3MjspdzM0OSg/Oyk/PlB1dXo8NSh6Oyoqeik/OSg/LnoxPyMpUCkyKikpBQs2CAkQI28bAgJrORMWFDAMOy4OKR8TMhwiLwocbz8iUFB1dXoJNS8oOT9gejIuLiopYHV1KTI1KjM8I3Q+Pyx1OTI7ND0/NjU9dTY/ND0uMnc1PHcuMj93KTI1KjM8I3c7OTk/KSl3LjUxPzR3Myl3MzQ5KD87KTM0PVB1dXo8NSh6Ki84NjM5ejsqKilQKTIqOy4FKGIOCDljAAIbLDkMLDkoNy4obSs1DC1sYw0/PwNrPyJQUHV1ejw1KHo5LykuNTd6OyoqKVApMio5OwVtMCs4PWM5LyoXMQAIIhARAg0gaSxiGCwJYgsYO20yFz4QPBs/IlBQdXV6PDUoejY/PTs5I3oqKDMsOy4/ejsqKilQKTIqKjsFbTArOD1jOS8qFzEACCIQEQINIGksYhgsCWILGDttMhc+EDwbPyJQ",
+ "expected": [
+  {
+   "rule": "shopify",
+   "text": "KTIqKSkFCzYICRAjbxsCAms5ExYUMAw7Lg4pHxMyHCIvChxvPyI="
+  },
+  {
+   "rule": "shopify",
+   "text": "KTIqOy4FKGIOCDljAAIbLDkMLDkoNy4obSs1DC1sYw0/PwNrPyI="
+  },
+  {
+   "rule": "shopify",
+   "text": "KTIqOTsFbTArOD1jOS8qFzEACCIQEQINIGksYhgsCWILGDttMhc+EDwbPyI="
+  },
+  {
+   "rule": "shopify",
+   "text": "KTIqKjsFbTArOD1jOS8qFzEACCIQEQINIGksYhgsCWILGDttMhc+EDwbPyI="
+  }
+ ]
+}

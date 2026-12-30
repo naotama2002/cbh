@@ -4,7 +4,9 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-pattern='URLSession|NWConnection|NWPathMonitor|import Network|CFNetwork|CFStream|SCNetworkReachability|WKWebView|import WebKit|https?://|NSURLConnection|socket\(|getaddrinfo'
+# 秘密情報の検出規則には URL の形（https://hooks.slack.com など）が入るので、URL の文字そのものではなく
+# 通信に使う部品と、URL から読み込む呼び出しを探す。
+pattern='URLSession|NWConnection|NWPathMonitor|import Network|CFNetwork|CFStream|SCNetworkReachability|WKWebView|import WebKit|NSURLConnection|socket\(|getaddrinfo|contentsOf: *URL\(string|URL\(string: *"https?:'
 
 if grep -RInE "$pattern" Sources Package.swift; then
   echo "ネットワークを使うコードが見つかりました。上の行を確認してください。" >&2

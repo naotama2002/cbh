@@ -1,0 +1,10 @@
+{
+ "fileName": "input.txt",
+ "input": "PTY5BT8jECwTMDUzFw4TIBQeDzMWGRAvEzA1Mz4dDCA+GRMpEzcpMxUzEDIDNxczPAtnZ1A=",
+ "expected": [
+  {
+   "rule": "grafana",
+   "text": "PTY5BT8jECwTMDUzFw4TIBQeDzMWGRAvEzA1Mz4dDCA+GRMpEzcpMxUzEDIDNxczPAtnZw=="
+  }
+ ]
+}

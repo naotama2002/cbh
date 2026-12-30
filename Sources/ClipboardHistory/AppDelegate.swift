@@ -44,6 +44,16 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
         monitor = PasteboardMonitor(store: store)
         monitor.onNewCopy = { [weak self] in self?.sequencer.reset() }
+        monitor.onSecretDetected = { findings, handling in
+            // 見つかった値そのものは出さず、種類だけ知らせる。
+            let kinds = Array(Set(findings.map(\.label))).sorted().prefix(2).joined(separator: "、")
+            switch handling {
+            case .mask:
+                HUD.show("\(kinds)らしい部分を伏せ字にして残しました", duration: 2.5)
+            default:
+                HUD.show("\(kinds)らしいので、履歴に残しませんでした", duration: 2.5)
+            }
+        }
         palette = PaletteController(app: self)
         ocr = OCRService(store: store)
         statusBar = StatusBarController(app: self)
@@ -79,6 +89,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
     private func applySettings(_ s: ClipSettings) {
         monitor.excludedBundleIDs = s.excludedBundleIDs
+        monitor.secretHandling = s.secretHandling
         monitor.isEnabled = s.historyEnabled
         ocr.isEnabled = s.historyEnabled && s.ocrEnabled
         registerHotKeys(s)

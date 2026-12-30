@@ -1,0 +1,14 @@
+{
+ "fileName": "input.txt",
+ "input": "FwMFLikxPyN3OyozdxsbGxsbGxsbGxsbG3cjNBBqGzA3FyMbPh0KFWgjOxU+MhctPg9Qai4pMT8jdzsqM3cbGxsbGxsbGxsbGxt3IzQQahswNxcjGz4dChVoIzsVPjIXLT4PUA==",
+ "expected": [
+  {
+   "rule": "tailscale",
+   "text": "LikxPyN3OyozdxsbGxsbGxsbGxsbG3cjNBBqGzA3FyMbPh0KFWgjOxU+MhctPg8="
+  },
+  {
+   "rule": "tailscale",
+   "text": "LikxPyN3OyozdxsbGxsbGxsbGxsbG3cjNBBqGzA3FyMbPh0KFWgjOxU+MhctPg8="
+  }
+ ]
+}

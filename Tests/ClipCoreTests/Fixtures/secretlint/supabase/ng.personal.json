@@ -1,0 +1,10 @@
+{
+ "fileName": "input.txt",
+ "input": "KTgqBWg7OW5ob21sbTxjaWs8OGxiaTtoP29taWhjbj5uOGtuazw/bjtjPGNQ",
+ "expected": [
+  {
+   "rule": "supabase",
+   "text": "KTgqBWg7OW5ob21sbTxjaWs8OGxiaTtoP29taWhjbj5uOGtuazw/bjtjPGM="
+  }
+ ]
+}

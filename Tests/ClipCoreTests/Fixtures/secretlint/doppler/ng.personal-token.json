@@ -1,0 +1,10 @@
+{
+ "fileName": "input.txt",
+ "input": "Pip0Ki50aDs5bmhvbWxtPGNpazw4bGJpO2g/b21paGNuPm44a25rPD9uO2M8Y2Jub1A=",
+ "expected": [
+  {
+   "rule": "doppler",
+   "text": "Pip0Ki50aDs5bmhvbWxtPGNpazw4bGJpO2g/b21paGNuPm44a25rPD9uO2M8Y2Jubw=="
+  }
+ ]
+}

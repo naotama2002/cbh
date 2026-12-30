@@ -28,7 +28,9 @@ let package = Package(
         ),
         .testTarget(
             name: "ClipCoreTests",
-            dependencies: ["ClipCore"]
+            dependencies: ["ClipCore"],
+            // secretlint のテスト用データ（MIT License, © azu）。THIRD_PARTY_NOTICES.md を参照。
+            resources: [.copy("Fixtures")]
         ),
     ]
 )

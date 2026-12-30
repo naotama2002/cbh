@@ -119,12 +119,14 @@ public struct ClipSettings: Codable, Equatable, Sendable {
     public var ocrEnabled: Bool = false
     public var defaultAction: DefaultAction = .paste
     public var excludedApps: [ExcludedApp] = ClipSettings.defaultExcludedApps
+    /// 秘密情報（API トークンなど）らしいコピーの扱い。検出の規則は secretlint を移植したもの。
+    public var secretHandling: SecretHandling = .skip
 
     public init() {}
 
     enum CodingKeys: String, CodingKey {
         case historyEnabled, historyShortcut, pasteSequentiallyShortcut, retention
-        case ocrEnabled, defaultAction, excludedApps
+        case ocrEnabled, defaultAction, excludedApps, secretHandling
     }
 
     public init(from decoder: Decoder) throws {
@@ -146,6 +148,7 @@ public struct ClipSettings: Codable, Equatable, Sendable {
         ocrEnabled = (try? c.decodeIfPresent(Bool.self, forKey: .ocrEnabled)) ?? defaults.ocrEnabled
         defaultAction = (try? c.decodeIfPresent(DefaultAction.self, forKey: .defaultAction)) ?? defaults.defaultAction
         excludedApps = (try? c.decodeIfPresent([ExcludedApp].self, forKey: .excludedApps)) ?? defaults.excludedApps
+        secretHandling = (try? c.decodeIfPresent(SecretHandling.self, forKey: .secretHandling)) ?? defaults.secretHandling
     }
 
     public func encode(to encoder: Encoder) throws {
@@ -157,6 +160,7 @@ public struct ClipSettings: Codable, Equatable, Sendable {
         try c.encode(ocrEnabled, forKey: .ocrEnabled)
         try c.encode(defaultAction, forKey: .defaultAction)
         try c.encode(excludedApps, forKey: .excludedApps)
+        try c.encode(secretHandling, forKey: .secretHandling)
     }
 
     public static func load(from defaults: UserDefaults) -> ClipSettings {

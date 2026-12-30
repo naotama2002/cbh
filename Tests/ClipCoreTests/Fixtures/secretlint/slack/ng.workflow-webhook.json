@@ -1,0 +1,18 @@
+{
+ "fileName": "input.txt",
+ "input": "Mi4uKilgdXUyNTUxKXQpNjs5MXQ5NTd1LigzPT0/KCl1DmpraGkbGBkedWtoaW5vbG1iY2praGl1aT5iOz5taG5tazk/azhsYjhvamhvPDs5PGNubGNpP2pQMi4uKilgdXUyNTUxKXQpNjs5MXQ5NTd1LigzPT0/KCl1H2praGkbGBkeHxx1a2hpbm9sbWJjamtoaW51aT5iOz5taG5tazk/azhsYjhvamhvPDs5PGNubGNpP2pQOS8oNnp3AnoKFQkOengyLi4qKWB1dTI1NTEpdCk2OzkxdDk1N3UtNSgxPDY1LSl1DmpraGkbGBkedRtqa2hpGxgZHnVraGlub2xtYmNqa2hpbm9sbWJ1HjwrbG9pLyxtPh0pbChjFGoPLioINBcPeFA=",
+ "expected": [
+  {
+   "rule": "slack",
+   "text": "Mi4uKilgdXUyNTUxKXQpNjs5MXQ5NTd1LigzPT0/KCl1DmpraGkbGBkedWtoaW5vbG1iY2praGl1aT5iOz5taG5tazk/azhsYjhvamhvPDs5PGNubGNpP2o="
+  },
+  {
+   "rule": "slack",
+   "text": "Mi4uKilgdXUyNTUxKXQpNjs5MXQ5NTd1LigzPT0/KCl1H2praGkbGBkeHxx1a2hpbm9sbWJjamtoaW51aT5iOz5taG5tazk/azhsYjhvamhvPDs5PGNubGNpP2o="
+  },
+  {
+   "rule": "slack",
+   "text": "Mi4uKilgdXUyNTUxKXQpNjs5MXQ5NTd1LTUoMTw2NS0pdQ5qa2hpGxgZHnUbamtoaRsYGR51a2hpbm9sbWJjamtoaW5vbG1idR48K2xvaS8sbT4dKWwoYxRqDy4qCDQXDw=="
+  }
+ ]
+}

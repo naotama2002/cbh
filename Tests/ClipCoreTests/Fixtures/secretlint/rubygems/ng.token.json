@@ -1,0 +1,10 @@
+{
+ "fileName": "input.txt",
+ "input": "KC84Iz0/NykFaDs5bmhvbWxtPGNpazw4bGJpO2g/b21paGNuPm44a25rPD9uO2M8Y2Jubz5vP2tvUA==",
+ "expected": [
+  {
+   "rule": "rubygems",
+   "text": "KC84Iz0/NykFaDs5bmhvbWxtPGNpazw4bGJpO2g/b21paGNuPm44a25rPD9uO2M8Y2Jubz5vP2tv"
+  }
+ ]
+}

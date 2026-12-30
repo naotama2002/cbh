@@ -1,0 +1,18 @@
+{
+ "fileName": "input.txt",
+ "input": "CSM0LjI/LjM5ei4/KS56LDs2Lz8pdno0Pyw/KHozKSkvPz56OCN6HjM9My47NhU5Pzs0dFA+NSoFLGsFaDs5bmhvbWxtPGNpazw4bGJpO2g/b21paGNuPm44a25rPD9uO2M8Y2Jubz5vP2tvaGtoPmloYmNsOzw7P2g5b1A+NTUFLGsFaG84PDhiaG4+bGJjaW9sbT9vbDs+b2NrOTs4bTltb24/bDk/OG8+PG1raGw7OW9jaz48a21jbz9raW5vPzxsPlA+NSgFLGsFb2g4bzlibD5oYz44YjtoPGNoO245O2tobTtiODtoOzljO2htazxrODttbz5vaWJoODxoOG88YjhrPzxoOGM7P1A=",
+ "expected": [
+  {
+   "rule": "digitalocean",
+   "text": "PjUqBSxrBWg7OW5ob21sbTxjaWs8OGxiaTtoP29taWhjbj5uOGtuazw/bjtjPGNibm8+bz9rb2hraD5paGJjbDs8Oz9oOW8="
+  },
+  {
+   "rule": "digitalocean",
+   "text": "PjU1BSxrBWhvODw4YmhuPmxiY2lvbG0/b2w7Pm9jazk7OG05bW9uP2w5PzhvPjxta2hsOzlvY2s+PGttY28/a2lubz88bD4="
+  },
+  {
+   "rule": "digitalocean",
+   "text": "PjUoBSxrBW9oOG85Ymw+aGM+OGI7aDxjaDtuOTtraG07Yjg7aDs5YztobWs8azg7bW8+b2liaDg8aDhvPGI4az88aDhjOz8="
+  }
+ ]
+}

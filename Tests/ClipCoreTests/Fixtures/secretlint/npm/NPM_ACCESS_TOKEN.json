@@ -1,0 +1,10 @@
+{
+ "fileName": "input.txt",
+ "input": "NCo3BSsxEDsYbBc8PAMMIAACDSs3OTUcbmMjKA8iCmktPGoWKTsxClA=",
+ "expected": [
+  {
+   "rule": "npm",
+   "text": "NCo3BSsxEDsYbBc8PAMMIAACDSs3OTUcbmMjKA8iCmktPGoWKTsxCg=="
+  }
+ ]
+}

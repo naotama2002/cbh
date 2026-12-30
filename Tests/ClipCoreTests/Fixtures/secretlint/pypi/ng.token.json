@@ -1,0 +1,14 @@
+{
+ "fileName": "input.txt",
+ "input": "CSM0LjI/LjM5ei4/KS56LDs2Lz8pdno0Pyw/KHozKSkvPz56OCN6CiMKE3RQCgMKEwUOFREfFGcqIyozdxs9HxM5EjYtOwlvLDk3OQhpET0VEmwjKy80FmM5NRFsCRA2LAgMaDkTbzUubhYgKTgfIDcbHzlrNgsDIDY7OB8pKC0oGCAWYgoMbB0qGTRrHgoiLmI9DjwyNTsWNiI5UCo7KSktNSg+emd6eCojKjN3Gz0fEzkSNi07CW8sOTc5IzQQahswNxcjGz4dChVoIzsVPjIXLT4PDh8yICocHwsRPRgQNWgvAjYtLB0zAjhiay8jFR0MDxEWIx9jPjgAERdtNRAdEmhpCWkYAj4AHG94UA==",
+ "expected": [
+  {
+   "rule": "pypi",
+   "text": "KiMqM3cbPR8TORI2LTsJbyw5NzkIaRE9FRJsIysvNBZjOTURbAkQNiwIDGg5E281Lm4WICk4HyA3Gx85azYLAyA2OzgfKSgtKBggFmIKDGwdKhk0ax4KIi5iPQ48MjU7FjYiOQ=="
+  },
+  {
+   "rule": "pypi",
+   "text": "KiMqM3cbPR8TORI2LTsJbyw5NzkjNBBqGzA3FyMbPh0KFWgjOxU+MhctPg8OHzIgKhwfCxE9GBA1aC8CNi0sHTMCOGJrLyMVHQwPERYjH2M+OAARF201EB0SaGkJaRgCPgAcbw=="
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "fileName": "input.txt",
+ "input": "OS8oNnp3Enp4AncbChN3ET8jYHo0LzQuMysFOTEFLj8pLgU/Yjg5PD5pPAUTLTYKEzctIAk0NzwTAG0yHBYeCz87biIyEyA0IAAsEQgKIBgPbx5qDQkLbm9tIhZieHoyLi4qKWB1dS4/KS53OyozdDsqKD85PzMsMzQ9dDk1N3U7KjN1LGt1KjM0PVA=",
+ "expected": [
+  {
+   "rule": "nuntiq",
+   "text": "NC80LjMrBTkxBS4/KS4FP2I4OTw+aTwFEy02ChM3LSAJNDc8EwBtMhwWHgs/O24iMhMgNCAALBEICiAYD28eag0JC25vbSIWYg=="
+  }
+ ]
+}
