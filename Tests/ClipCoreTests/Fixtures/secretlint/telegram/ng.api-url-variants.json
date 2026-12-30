@@ -1,0 +1,14 @@
+{
+ "fileName": "input.txt",
+ "input": "Mi4uKilgdXUbChN0Dj82Pz0oOzd0NSg9YG5uaXU4NS5raGlub2xtYmNgGwo5LwwALDMdFS0+YjNpMhsWGBkXMSAqFAApCS4wAC8LDWl1PT8uFz9QMi4uKmB1dTY1OTs2MjUpLmBiamJrdTwzNj91ODUua2hpbm9sbWJjYBsKOS8MACwzHRUtPmIzaTIbFhgZFzEgKhQAKQkuMAAvCw1pdSoyNS41KXU8MzY/BWp0MCo9UA==",
+ "expected": [
+  {
+   "rule": "telegram",
+   "text": "a2hpbm9sbWJjYBsKOS8MACwzHRUtPmIzaTIbFhgZFzEgKhQAKQkuMAAvCw1p"
+  },
+  {
+   "rule": "telegram",
+   "text": "a2hpbm9sbWJjYBsKOS8MACwzHRUtPmIzaTIbFhgZFzEgKhQAKQkuMAAvCw1p"
+  }
+ ]
+}

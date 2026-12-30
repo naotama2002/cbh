@@ -1,0 +1,10 @@
+{
+ "fileName": "input.txt",
+ "input": "Mi4uKilgdXU7KjN0Lj82Pz0oOzd0NSg9dTg1LmtoaW5vbG1iY2AbCjkvDAAsMx0VLT5iM2kyGxYYGRcxICoUACkJLjAALwsNaXU9Py4XP1A=",
+ "expected": [
+  {
+   "rule": "telegram",
+   "text": "a2hpbm9sbWJjYBsKOS8MACwzHRUtPmIzaTIbFhgZFzEgKhQAKQkuMAAvCw1p"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "fileName": "input.txt",
+ "input": "Mi4uKilgdXUyNTUxKXQpNjs5MXQ5NTd1KT8oLDM5Pyl1DgICAgICdRgCAgICAnUCAgICAgICAgICUFAOKD87LnoyLi4qKWB1dTI1NTEpdCk2OzkxdDk1N3UpPygsMzk/KXUOa2tra2sbG3UYGxsbG2traxt1KxEzKAgNOzYoIxgdKxEzKAgNOzYoIxgdejspeik/OSg/LnRQ",
+ "expected": [
+  {
+   "rule": "slack",
+   "text": "Mi4uKilgdXUyNTUxKXQpNjs5MXQ5NTd1KT8oLDM5Pyl1DgICAgICdRgCAgICAnUCAgICAgICAgIC"
+  },
+  {
+   "rule": "slack",
+   "text": "Mi4uKilgdXUyNTUxKXQpNjs5MXQ5NTd1KT8oLDM5Pyl1Dmtra2trGxt1GBsbGxtra2sbdSsRMygIDTs2KCMYHSsRMygIDTs2KCMYHQ=="
+  }
+ ]
+}

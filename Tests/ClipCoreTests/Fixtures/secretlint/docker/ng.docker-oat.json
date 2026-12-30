@@ -1,0 +1,14 @@
+{
+ "fileName": "input.txt",
+ "input": "HhUZER8IBQ4VER8UZz45MSgFNTsuBR48K2xvaS8sbT4dKWwoYxRqDy4qCDQXDwouCxs4P28cUD41OTE/KHo2NT0zNHp3L3o/Ijs3KjY/encqej45MSgFNTsuBR48K2xvaS8sbT4dKWwoYxRqDy4qCDQXDwouC1A=",
+ "expected": [
+  {
+   "rule": "docker",
+   "text": "PjkxKAU1Oy4FHjwrbG9pLyxtPh0pbChjFGoPLioINBcPCi4LGzg/bxw="
+  },
+  {
+   "rule": "docker",
+   "text": "PjkxKAU1Oy4FHjwrbG9pLyxtPh0pbChjFGoPLioINBcPCi4L"
+  }
+ ]
+}

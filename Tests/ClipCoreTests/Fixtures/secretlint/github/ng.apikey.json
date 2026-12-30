@@ -1,0 +1,10 @@
+{
+ "fileName": "input.txt",
+ "input": "PTIqBS0NCi1vMW47Ajk7Dm48FApqDzk0AC0QDwwcMWwWFWoqExQPIlA=",
+ "expected": [
+  {
+   "rule": "github",
+   "text": "PTIqBS0NCi1vMW47Ajk7Dm48FApqDzk0AC0QDwwcMWwWFWoqExQPIg=="
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "fileName": "input.txt",
+ "input": "Lyk/KHcuNTE/NGd4IjUiKndoaWNibm1vbmJsaXdoaW5iY21vbGhpampqd2hpbmJjbWlsaGlqamp3OTg4PmltamJqaG1pImk/PGhvbW07aztpbG9paW54UA==",
+ "expected": [
+  {
+   "rule": "slack",
+   "text": "IjUiKndoaWNibm1vbmJsaXdoaW5iY21vbGhpampqd2hpbmJjbWlsaGlqamp3OTg4PmltamJqaG1pImk/PGhvbW07aztpbG9paW4="
+  }
+ ]
+}

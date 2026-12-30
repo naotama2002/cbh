@@ -9,6 +9,7 @@ Tinycast のクリップボード履歴を置き換えるための、自作の m
 - **外部ライブラリを使わない。** Apple の標準フレームワーク（AppKit・SwiftUI・SQLite・Vision など）だけです。
 - **データはこの Mac の中だけ。** `~/Library/Application Support/ClipboardHistory/` に保存します（フォルダは自分だけが読める設定）。
 - **パスワードは記録しない。** パスワード管理アプリが「機密」の印を付けたコピーと、除外アプリからのコピーは読みません。
+- **秘密情報らしいコピーは残さない。** API トークン・秘密鍵・接続文字列のパスワードを見つけたら、履歴に残しません（設定で「伏せ字にして残す」「調べない」も選べます）。検出の規則は [secretlint](https://github.com/secretlint/secretlint) を移植したものです（下の「謝辞」を参照）。
 
 ## 必要な権限
 
@@ -65,8 +66,18 @@ INSTALL=1 ./scripts/build-app.sh   # ビルドして ~/Applications に入れて
 ## 構成
 
 ```
-Sources/ClipCore/          画面を持たない中核（保存・検索・分類・設定）。テスト対象
+Sources/ClipCore/          画面を持たない中核（保存・検索・分類・設定・秘密情報の検出）。テスト対象
 Sources/ClipboardHistory/  メニューバーアプリ（AppKit / SwiftUI）
-Tests/ClipCoreTests/       中核のテスト
+Tests/ClipCoreTests/       中核のテスト（Fixtures/secretlint は secretlint のテスト用データ）
 scripts/                   ビルド・確認用のスクリプト
 ```
+
+## 謝辞
+
+秘密情報の検出は、[azu](https://github.com/azu) さんの [secretlint](https://github.com/secretlint/secretlint) のおすすめ規則（`@secretlint/secretlint-rule-preset-recommend`）を Swift に移植したものです。
+規則の正規表現、見本の値を除く仕組み、チェックサムの確かめ方は secretlint のソースに合わせています。また、secretlint のテスト用データを使って、移植した規則が secretlint と同じ結果になることを確かめています。
+秘密情報を記録しないという考え方は、azu さんの [SecureClipboard](https://github.com/secretlint/secure-clipboard) と、その[紹介記事](https://efcl.info/2026/04/19/secure-clipboard/)から学びました。
+
+secretlint は MIT License で公開されています。著作権表示とライセンス本文は [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) にあります。
+
+このほか、設計の参考にしたアプリ: [Tinycast](https://github.com/abue-ammar/tinycast)（機能の範囲）、[Clipy](https://github.com/Clipy/Clipy)、[Dupin](https://dupin.app/)。これらのコードは使っていません。

@@ -1,0 +1,10 @@
+{
+ "fileName": "input.txt",
+ "input": "PTYqOy53Mh8zFi0PIxM0EzEfLwgxFD0XLBVQ",
+ "expected": [
+  {
+   "rule": "gitlab",
+   "text": "PTYqOy53Mh8zFi0PIxM0EzEfLwgxFD0XLBU="
+  }
+ ]
+}

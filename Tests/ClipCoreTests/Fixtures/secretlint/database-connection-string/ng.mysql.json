@@ -1,0 +1,30 @@
+{
+ "fileName": "input.txt",
+ "input": "eXoMOzYzPnoXIwkLFno5NTQ0PzkuMzU0eikuKDM0PSl6LTMuMnooPzs2ejkoPz4/NC4zOzYpUFB5ehcjCQsWeikuOzQ+Oyg+ejk1NDQ/OS4zNTRQOTU0KS56FwMJCxYFDwgTemd6eDcjKSs2YHV1PjgvKT8oYDk1Nyo2aSIKLT4aNyMpKzZ0KT8oLD8odDk1N2BpaWpsdT47Ljs4Oyk/eGFQUHl6FyMJCxZ6EB4YGXo5NTQ0PzkuMzU0UDk1NCkuehcDCQsWBRAeGBl6Z3p4MD44OWA3IykrNmB1dTs+NzM0YCkuKGo0PQpuKSkaPjh0OTU3Kjs0I3Q5NTdgaWlqbHU7KioFPjh4YVBQeXoXIwkLFno8KDU3ejs+PjMuMzU0OzZ6OTspPylQGRUUFB8ZDhMVFAUPCBNneDcjKSs2YHV1KDU1LmA3bmgqNjUgaC0+Gj01NT02P3Q5NTdgb25pbnUuMj89MzwueFA3IykrNnp3dy8pPyhnPjU7PjczNHp3dyo7KSktNSg+ZykuKDU0PSoab297end3MjUpLmc+OHc3IykrNnc7Nylpd2hpbW1vdz41dy8pPyh3bW1taGhqb3dqdDt0Pjh0NTQ+Mz0zLjs2NTk/OzR0OTU3UDA+ODlgNyMpKzZgdXUpOzQ+I2ApPzkoPy4aATcjMjUpLmtga2tra3Y3IzI1KS5oYGhoaGgHdT44UDA+ODlgNyMpKzZgdXUBcjI1KS5nNyMyNSkua3YqNSguZ2tra2t2Lyk/KGcpOzQ+I3YqOykpLTUoPmcpPzkoPy5zdnIyNSkuZzcjMjUpLmh2KjUoLmdoaGhodi8pPyhnPDM0NHYqOykpLTUoPmcpPzkoPy5zB3U+OFAJPygsPyhnNyMJPygsPygbPj4oPykpYR47Ljs4Oyk/ZzcjHjsuOxg7KT9hDzM+ZzcjDyk/KDQ7Nz9hCi0+ZzcjCjspKS01KD5hUFB5ehs+PjMuMzU0OzZ6Lj8pLno5Oyk/KXo8NSh6KjspKS01KD56KjsuLj8oNCl6LjI7LnopMjUvNj56OD96Pj8uPzkuPz5QNyMpKzZgdXUuPykuLyk/KGApPzkoPy4RPyNraGkaPjh0Kig1PnQzNC4/KDQ7NmBpaWpsdS4/KS4+OFA3IykrNmB1dTsqMy8pPyhgKjspKQ1qKD57GjM0Lj8oNDs2dD44dDk1N2BpaWpsdTsqM1A3IykrNmB1dT4/LC8pPyhgNyMJPzkoPy5oamhuGj44dCk/KCw/KHQ5NTdgaWlqbHU+PywFPjg=",
+ "expected": [
+  {
+   "rule": "database-connection-string",
+   "text": "NyMpKzZgdXU+OC8pPyhgOTU3KjZpIgotPho3IykrNnQpPygsPyh0OTU3YGlpamx1PjsuOzg7KT94YQ=="
+  },
+  {
+   "rule": "database-connection-string",
+   "text": "MD44OWA3IykrNmB1dTs+NzM0YCkuKGo0PQpuKSkaPjh0OTU3Kjs0I3Q5NTdgaWlqbHU7KioFPjh4YQ=="
+  },
+  {
+   "rule": "database-connection-string",
+   "text": "NyMpKzZgdXUoNTUuYDduaCo2NSBoLT4aPTU1PTY/dDk1N2BvbmludS4yPz0zPC54"
+  },
+  {
+   "rule": "database-connection-string",
+   "text": "NyMpKzZgdXUuPykuLyk/KGApPzkoPy4RPyNraGkaPjh0Kig1PnQzNC4/KDQ7NmBpaWpsdS4/KS4+OA=="
+  },
+  {
+   "rule": "database-connection-string",
+   "text": "NyMpKzZgdXU7KjMvKT8oYCo7KSkNaig+exozNC4/KDQ7NnQ+OHQ5NTdgaWlqbHU7KjM="
+  },
+  {
+   "rule": "database-connection-string",
+   "text": "NyMpKzZgdXU+PywvKT8oYDcjCT85KD8uaGpobho+OHQpPygsPyh0OTU3YGlpamx1Pj8sBT44"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "fileName": "input.txt",
+ "input": "udnhPjUqBSxrBWpiPG47OGxrPGxjOTg/OD5iPG05bD8/PGw7Y2xjYjltaTtrPD9pazk+aTxpaDhsaj9qYmI5ODhtOW4+PD9qaGO52eFQmO0+NSoFLGsFO2hpa21pOzlramI8az9iPz9ubjs/bzg7aG45aWpuODw8OD5vaTlua20/Pj47az4+aTw+Y21rbG5jbDxqbG1uYpjtUA==",
+ "expected": [
+  {
+   "rule": "digitalocean",
+   "text": "PjUqBSxrBWpiPG47OGxrPGxjOTg/OD5iPG05bD8/PGw7Y2xjYjltaTtrPD9pazk+aTxpaDhsaj9qYmI5ODhtOW4+PD9qaGM="
+  },
+  {
+   "rule": "digitalocean",
+   "text": "PjUqBSxrBTtoaWttaTs5a2piPGs/Yj8/bm47P284O2huOWlqbjg8PDg+b2k5bmttPz4+O2s+Pmk8PmNta2xuY2w8amxtbmI="
+  }
+ ]
+}

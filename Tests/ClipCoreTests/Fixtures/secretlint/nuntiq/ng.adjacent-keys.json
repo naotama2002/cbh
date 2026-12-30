@@ -1,0 +1,18 @@
+{
+ "fileName": "input.txt",
+ "input": "NC80LjMrBTkxBTYzLD8Fa21ibT9tbWoFGSJpGA5rIC1uAjIYNxUtDhQ0DiArAgwpKTcADTQeYjR3AjUpCxYNKwIQE2o8MzZtGXY0LzQuMysFKjEFNjMsPwVpaGw/Y2loOAUqOSwWGT0pKTIiFx5ibj5oAyMdYjcrKDECEzkCGB1qdwMyMTQYbQtsIB4PaT09DihiejQvNC4zKwU5MQUuPykuBT9iODk8Pmk8BRMtNgoTNy0gCTQ3PBMAbTIcFh4LPztuIjITIDQgACwRCAogGA9vHmoNCQtub20iFmJQ",
+ "expected": [
+  {
+   "rule": "nuntiq",
+   "text": "NC80LjMrBTkxBTYzLD8Fa21ibT9tbWoFGSJpGA5rIC1uAjIYNxUtDhQ0DiArAgwpKTcADTQeYjR3AjUpCxYNKwIQE2o8MzZtGQ=="
+  },
+  {
+   "rule": "nuntiq",
+   "text": "NC80LjMrBSoxBTYzLD8FaWhsP2NpaDgFKjksFhk9KSkyIhceYm4+aAMjHWI3KygxAhM5AhgdancDMjE0GG0LbCAeD2k9PQ4oYg=="
+  },
+  {
+   "rule": "nuntiq",
+   "text": "NC80LjMrBTkxBS4/KS4FP2I4OTw+aTwFEy02ChM3LSAJNDc8EwBtMhwWHgs/O24iMhMgNCAALBEICiAYD28eag0JC25vbSIWYg=="
+  }
+ ]
+}

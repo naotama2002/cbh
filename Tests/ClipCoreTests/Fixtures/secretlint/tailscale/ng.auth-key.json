@@ -1,0 +1,10 @@
+{
+ "fileName": "input.txt",
+ "input": "LikxPyN3Oy8uMncZGRkZGRkZGRkZGRl3LTA4IgxsDCwRDB0jHQoxDgw0bB4KEh8VUA==",
+ "expected": [
+  {
+   "rule": "tailscale",
+   "text": "LikxPyN3Oy8uMncZGRkZGRkZGRkZGRl3LTA4IgxsDCwRDB0jHQoxDgw0bB4KEh8V"
+  }
+ ]
+}

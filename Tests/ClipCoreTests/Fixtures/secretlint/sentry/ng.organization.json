@@ -1,0 +1,10 @@
+{
+ "fileName": "input.txt",
+ "input": "KTQuKCMpBT8jEGoAAhRqEzA1MwASDC44AjEzFhkQKgMCCzMVMBhjBQhpET0VEmwjKy80FmM5NRFsCRA2LAgMaDkTbzUubhYgKTgfIDcbHzlrNgtQ",
+ "expected": [
+  {
+   "rule": "sentry",
+   "text": "KTQuKCMpBT8jEGoAAhRqEzA1MwASDC44AjEzFhkQKgMCCzMVMBhjBQhpET0VEmwjKy80FmM5NRFsCRA2LAgMaDkTbzUubhYgKTgfIDcbHzlrNgs="
+  }
+ ]
+}

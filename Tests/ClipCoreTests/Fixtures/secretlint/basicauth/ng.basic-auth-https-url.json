@@ -1,0 +1,10 @@
+{
+ "fileName": "input.txt",
+ "input": "eXoSDg4KCXo4OykzOXo7Ly4yeikyNS82PnopLjM2Nno4P3o+Py4/OS4/PlA5NTQpLnobChMFDwgWemd6eDIuLiopYHV1Lyk/KGApPzkoPy5raGkaOyozdD8iOzcqNj90OTU3dT80Pio1MzQueGE=",
+ "expected": [
+  {
+   "rule": "basicauth",
+   "text": "Mi4uKilgdXUvKT8oYCk/OSg/LmtoaRo7KjN0PyI7Nyo2P3Q5NTc="
+  }
+ ]
+}

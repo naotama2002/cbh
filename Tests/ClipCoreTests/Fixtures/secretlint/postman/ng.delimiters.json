@@ -1,0 +1,14 @@
+{
+ "fileName": "input.txt",
+ "input": "MT8jZwoXGxF3aDs5bmhvbWxtPGNpazw4bGJpO2g/b21pd2hjbj5uOGtuazw/bjtjPGNibm8+bz9rb2hraD5paGJjbDt2UDE/I2cKFxsRd2g7OW5ob21sbTxjaWs8OGxiaTtoP29taXdoY24+bjhrbms8P247YzxjYm5vPm8/a29oa2g+aWhiY2w7YVA=",
+ "expected": [
+  {
+   "rule": "postman",
+   "text": "ChcbEXdoOzluaG9tbG08Y2lrPDhsYmk7aD9vbWl3aGNuPm44a25rPD9uO2M8Y2Jubz5vP2tvaGtoPmloYmNsOw=="
+  },
+  {
+   "rule": "postman",
+   "text": "ChcbEXdoOzluaG9tbG08Y2lrPDhsYmk7aD9vbWl3aGNuPm44a25rPD9uO2M8Y2Jubz5vP2tvaGtoPmloYmNsOw=="
+  }
+ ]
+}

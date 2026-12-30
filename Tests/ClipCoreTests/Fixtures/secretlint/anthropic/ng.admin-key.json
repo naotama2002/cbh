@@ -1,0 +1,10 @@
+{
+ "fileName": "input.txt",
+ "input": "GxQOEggVChMZBRseFxMUBREfA2cpMXc7NC53Oz43MzRqa3cePDAcYxICGWINFh0sFgIuFy8/azkiEGl3dx8sOxcjdzEoOWwMCRsIHiIjBTksbnduERc9IikXawADDRcLKCwJEA8zChIyAg5sAjNuA28rGzViDBkWFghsNwNjFi0bG1A=",
+ "expected": [
+  {
+   "rule": "anthropic",
+   "text": "KTF3OzQudzs+NzM0amt3HjwwHGMSAhliDRYdLBYCLhcvP2s5IhBpd3cfLDsXI3cxKDlsDAkbCB4iIwU5LG53bhEXPSIpF2sAAw0XCygsCRAPMwoSMgIObAIzbgNvKxs1YgwZFhYIbDcDYxYtGxs="
+  }
+ ]
+}

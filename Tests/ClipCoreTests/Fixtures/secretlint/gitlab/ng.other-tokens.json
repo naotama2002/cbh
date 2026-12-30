@@ -1,0 +1,78 @@
+{
+ "fileName": "input.txt",
+ "input": "FRsPDhIFCR8ZCB8OZz02NTspd2k+Yjs+bWhubWs5P2s4bGI4b2pobzw7OTxjbmxjaT9qaT5iOz5taG5tazk/azhsYjhvamhvPDs5PGNubGNpP2pQHh8KFhUDBQ4VER8UZz02Pi53HjwrbG9pLyxtPh0pbChjFGoPLipQCA8UFB8IZz02KC53HjwrbG9pLyxtPh0pbChjFGoPLipQCA8UFB8IBQ4DCh9nPTYoLncuawUePCtsb2kvLG0+HSlsKGMUag8uKlAIDxQUHwgFCB8dEwkOHwgfHmc9NiguKHcePCtsb2kvLG0+HSlsKGMUag8uKlAIDxQUHwgFCBUPDhsYFh9nPTYoLncePCtsb2kvLG0+HSlsKGMUag8uKgg0Fw8KLgsbOD9vHAINDxEWA2kydGprdGogaS5qM28obFAIDxQUHwgFCBUPDhsYFh8FFRYeZz02KC53LmkFHjwrbG9pLyxtPh0pbChjFGoPLioINBcPCi4LGzg/bxwCDQ8RFgNpMnRqIGkuajNvKGxQGRMFEBUYBQ4VER8UZz02OTgud2xuBR48K2xvaS8sbT4dKWwoYxRqDy4qUA4IEx0dHwhnPTYqLi53aT5iOz5taG5tazk/azhsYjhvamhvPDs5PGNubGNpP2ppPmI7Pm1oblAOCBMdHR8IBQkSFQgOZz02Ki4udx48K2xvaS8sbT4dKWwoYxRqDy4qUDIuLiopYHV1PTMuNjs4dD8iOzcqNj90OTU3dT0oNS8qdDsuNTdlPD8/PgUuNTE/NGc9Njwudx48K2xvaS8sbT4dKWwoYxRqDy4qUDIuLiopYHV1PTMuNjs4dD8iOzcqNj90OTU3dT0oNS8qdDsuNTdlPD8/PgUuNTE/NGc9Njwud2k+Yjs+bWhubWs5P2s4bGI4b2pobzw7OTxjbmxjaT9qaT5iOz5taG5tazk/azhsYjhvamhvPDs5PGNubGNpP2p3a2hpUBcbExZnMzQ5NTczND1xPTYzNy53aS5qM28obGIoNjEzYzQzNSBjOWhjKD9qPBo/Ijs3KjY/dDk1N1ARGwlnPTY7PT80LncePCtsb2kvLG0+HSlsKGMUag8uKgg0Fw8KLgsbOD9vHAINDxEWA2kyEgIdOzUILxAfKFARGwkFCBUPDhsYFh9nPTY7PT80LncePCtsb2kvLG0+HSlsKGMUag8uKgg0Fw8KLgsbOD9vHAINDxEWA2kydGprdGogaS5qM28obFAJGRMXZz02KTU7LncePCtsb2kvLG0+HSlsKGMUag8uKlAcFhsdCWc9Njw8OS53HjwrbG9pLyxtPh0pbChjFGoPLipQExQJDhsUGR8FCggfHBMCZz8iOzcqNj93PTY+LncePCtsb2kvLG0+HSlsKGMUag8uKlA=",
+ "expected": [
+  {
+   "rule": "gitlab",
+   "text": "PTY1Oyl3aT5iOz5taG5tazk/azhsYjhvamhvPDs5PGNubGNpP2ppPmI7Pm1obm1rOT9rOGxiOG9qaG88Ozk8Y25sY2k/ag=="
+  },
+  {
+   "rule": "gitlab",
+   "text": "PTY+LncePCtsb2kvLG0+HSlsKGMUag8uKg=="
+  },
+  {
+   "rule": "gitlab",
+   "text": "PTYoLncePCtsb2kvLG0+HSlsKGMUag8uKg=="
+  },
+  {
+   "rule": "gitlab",
+   "text": "PTYoLncuawUePCtsb2kvLG0+HSlsKGMUag8uKg=="
+  },
+  {
+   "rule": "gitlab",
+   "text": "PTYoLih3HjwrbG9pLyxtPh0pbChjFGoPLio="
+  },
+  {
+   "rule": "gitlab",
+   "text": "PTYoLncePCtsb2kvLG0+HSlsKGMUag8uKgg0Fw8KLgsbOD9vHAINDxEWA2kydGprdGogaS5qM28obA=="
+  },
+  {
+   "rule": "gitlab",
+   "text": "PTYoLncuaQUePCtsb2kvLG0+HSlsKGMUag8uKgg0Fw8KLgsbOD9vHAINDxEWA2kydGogaS5qM28obA=="
+  },
+  {
+   "rule": "gitlab",
+   "text": "PTY5OC53bG4FHjwrbG9pLyxtPh0pbChjFGoPLio="
+  },
+  {
+   "rule": "gitlab",
+   "text": "PTYqLi53aT5iOz5taG5tazk/azhsYjhvamhvPDs5PGNubGNpP2ppPmI7Pm1obg=="
+  },
+  {
+   "rule": "gitlab",
+   "text": "PTYqLi53HjwrbG9pLyxtPh0pbChjFGoPLio="
+  },
+  {
+   "rule": "gitlab",
+   "text": "PTY8LncePCtsb2kvLG0+HSlsKGMUag8uKg=="
+  },
+  {
+   "rule": "gitlab",
+   "text": "PTY8LndpPmI7Pm1obm1rOT9rOGxiOG9qaG88Ozk8Y25sY2k/amk+Yjs+bWhubWs5P2s4bGI4b2pobzw7OTxjbmxjaT9qd2toaQ=="
+  },
+  {
+   "rule": "gitlab",
+   "text": "PTYzNy53aS5qM28obGIoNjEzYzQzNSBjOWhjKD9qPA=="
+  },
+  {
+   "rule": "gitlab",
+   "text": "PTY7PT80LncePCtsb2kvLG0+HSlsKGMUag8uKgg0Fw8KLgsbOD9vHAINDxEWA2kyEgIdOzUILxAfKA=="
+  },
+  {
+   "rule": "gitlab",
+   "text": "PTY7PT80LncePCtsb2kvLG0+HSlsKGMUag8uKgg0Fw8KLgsbOD9vHAINDxEWA2kydGprdGogaS5qM28obA=="
+  },
+  {
+   "rule": "gitlab",
+   "text": "PTYpNTsudx48K2xvaS8sbT4dKWwoYxRqDy4q"
+  },
+  {
+   "rule": "gitlab",
+   "text": "PTY8PDkudx48K2xvaS8sbT4dKWwoYxRqDy4q"
+  },
+  {
+   "rule": "gitlab",
+   "text": "PTY+LncePCtsb2kvLG0+HSlsKGMUag8uKg=="
+  }
+ ]
+}

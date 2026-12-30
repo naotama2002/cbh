@@ -1,0 +1,10 @@
+{
+ "fileName": "input.txt",
+ "input": "FA8UDhMLBRsKEwURHwNnNC80LjMrBTkxBTYzLD8Fa21ibT9tbWoFGSJpGA5rIC1uAjIYNxUtDhQ0DiArAgwpKTcADTQeYjR3AjUpCxYNKwIQE2o8MzZtGVA=",
+ "expected": [
+  {
+   "rule": "nuntiq",
+   "text": "NC80LjMrBTkxBTYzLD8Fa21ibT9tbWoFGSJpGA5rIC1uAjIYNxUtDhQ0DiArAgwpKTcADTQeYjR3AjUpCxYNKwIQE2o8MzZtGQ=="
+  }
+ ]
+}

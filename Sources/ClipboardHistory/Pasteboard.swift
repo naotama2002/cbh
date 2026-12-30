@@ -11,7 +11,10 @@ final class PasteboardMonitor {
     private var timer: Timer?
 
     var excludedBundleIDs: Set<String> = []
+    var secretHandling: SecretHandling = .skip
     var onNewCopy: (() -> Void)?
+    /// 秘密情報らしいコピーを見つけたとき（残さなかったか、伏せ字にしたか）。
+    var onSecretDetected: (([SecretFinding], SecretHandling) -> Void)?
 
     var isEnabled = false {
         didSet {
@@ -57,7 +60,12 @@ final class PasteboardMonitor {
 
         let front = NSWorkspace.shared.frontmostApplication
         if let id = front?.bundleIdentifier, excludedBundleIDs.contains(id) { return }
-        guard let capture = PasteboardIO.read(pasteboard, source: front) else { return }
+        guard let read = PasteboardIO.read(pasteboard, source: front) else { return }
+        let (capture, findings) = read.applyingSecretPolicy(secretHandling)
+        if !findings.isEmpty {
+            onSecretDetected?(findings, secretHandling)
+        }
+        guard let capture else { return }
         if store.add(capture) != nil {
             onNewCopy?()
         }

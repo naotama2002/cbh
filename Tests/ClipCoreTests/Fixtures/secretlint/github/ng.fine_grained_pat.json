@@ -1,0 +1,10 @@
+{
+ "fileName": "input.txt",
+ "input": "PTMuMi84BSo7LgVraxsbHRNtaRNqEhwDYi0QKC9uNw4tBQA2KiI7DDMJAwsvER8OHRcOAhcxOA0cKAAZKzA7KW8VKgIJDwpsPW8gOCgfaAoIDxNtGTwIAGk3aSBpUA==",
+ "expected": [
+  {
+   "rule": "github",
+   "text": "PTMuMi84BSo7LgVraxsbHRNtaRNqEhwDYi0QKC9uNw4tBQA2KiI7DDMJAwsvER8OHRcOAhcxOA0cKAAZKzA7KW8VKgIJDwpsPW8gOCgfaAoIDxNtGTwIAGk3aSBp"
+  }
+ ]
+}

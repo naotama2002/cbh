@@ -1,0 +1,10 @@
+{
+ "fileName": "input.txt",
+ "input": "IjsqKndrdxsbaBANCW0YHx4ed2toaW5vbWxsa2JjY2N3a2hpbmpramxuaWNsaW9tbTs4bW5uYz88Ymprbjs+P29uYmhrbmk+O2NiOThubDg4Ym9pb285am5oYmtoaW56Myl6Oyoqei41MT80KVA=",
+ "expected": [
+  {
+   "rule": "slack",
+   "text": "IjsqKndrdxsbaBANCW0YHx4ed2toaW5vbWxsa2JjY2N3a2hpbmpramxuaWNsaW9tbTs4bW5uYz88Ymprbjs+P29uYmhrbmk+O2NiOThubDg4Ym9pb285am5oYmtoaW4="
+  }
+ ]
+}

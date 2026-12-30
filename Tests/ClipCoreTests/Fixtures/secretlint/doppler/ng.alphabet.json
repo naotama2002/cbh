@@ -1,0 +1,14 @@
+{
+ "fileName": "input.txt",
+ "input": "Pip0Ki50ahsgahsgahsgahsgahsgahsgahsgahsgahsgahsgahsgahsgahsgalA+KnQpLnQ/NCwFa3dodAhpET0VEmwjKy80FmM5NRFsCRA2PjMvNTkyIDYqKD88MzE3MDEuIDNQ",
+ "expected": [
+  {
+   "rule": "doppler",
+   "text": "Pip0Ki50ahsgahsgahsgahsgahsgahsgahsgahsgahsgahsgahsgahsgahsgag=="
+  },
+  {
+   "rule": "doppler",
+   "text": "Pip0KS50PzQsBWt3aHQIaRE9FRJsIysvNBZjOTURbAkQNj4zLzU5MiA2Kig/PDMxNzAxLiAz"
+  }
+ ]
+}

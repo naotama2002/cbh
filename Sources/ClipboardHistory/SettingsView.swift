@@ -68,6 +68,17 @@ struct SettingsView: View {
                     .foregroundStyle(.secondary)
             }
 
+            Section("秘密情報") {
+                Picker("API トークンや秘密鍵らしいコピー", selection: $settings.value.secretHandling) {
+                    ForEach(SecretHandling.allCases, id: \.self) { handling in
+                        Text(handling.label).tag(handling)
+                    }
+                }
+                Text("GitHub・AWS・Slack・OpenAI などのトークン、秘密鍵、接続文字列のパスワードを見つけます。見つける規則は azu さんの secretlint のおすすめ規則を移植したものです。")
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
+            }
+
             Section("記録しないアプリ") {
                 List(selection: $selectedExcluded) {
                     ForEach(settings.value.excludedApps) { excluded in
@@ -140,7 +151,7 @@ struct SettingsView: View {
             }
         }
         .formStyle(.grouped)
-        .frame(width: 580, height: 700)
+        .frame(width: 580, height: 760)
         .onAppear(perform: refreshStatus)
         .onReceive(Timer.publish(every: 2, on: .main, in: .common).autoconnect()) { _ in
             refreshStatus()
